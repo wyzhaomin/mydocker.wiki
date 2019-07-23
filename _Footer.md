@@ -1,8 +1,6 @@
 #!/bin/bash
 
-echo hello``
-if [ $? -ne 0 ] ; then
-
-           echo world
-
-fi 
+echo hello<br>
+if [ $? -ne 0 ]; then<br>
+  echo world<br>
+fi<br>
