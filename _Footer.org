@@ -1,0 +1,12 @@
+ + de
+ - sdfsd
+ 
+
+#+BEGIN_EXAMPLE
+#!/bin/bash
+
+echo 
+if []; then
+ echo sdf
+fi
+#+END_EXAMPLE
