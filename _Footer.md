@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo sdfdsf
-if [] ; then
- sdfsdfsdf
+echo hello
+if [ $? -ne 0 ] ; then
+ echo world
 fi 
