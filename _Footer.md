@@ -1,6 +1,6 @@
-#!/bin/bash
+#!/bin/bash<br>
 
 echo hello<br>
 if [ $? -ne 0 ]; then<br>
-  echo world<br>
+&nbsp;&nbsp;echo world<br>
 fi<br>
